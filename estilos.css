@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.caja {
+    text-align: center;
+    background: rgb(2, 77, 83);
+    color: white;
+    border: 3px solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+.cabacera {
+    text-align: center;
+}
+.banner {
+    margin: 20px 5%;
+    width: 50%;
+}
+html {
+    font-family: "Roboto", sans-serif;
+    background: gray;
+}
+h1 {
+    font-size: 48px;
+}
+.cuerpo {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.descripcion {
+    flex: 9px;
+}
+.lateral {
+    flex: 3px;
+    font-size: 20px;
+}
+.pie {
+    text-align: center;
+}
